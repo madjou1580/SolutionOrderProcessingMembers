@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace OPMBL {
+namespace OPMBL.Domein {
     public class Event {
 
         public int Id { get; set; }

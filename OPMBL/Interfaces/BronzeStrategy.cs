@@ -5,9 +5,9 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace OPMBL.Interfaces {
-    public class BronzeStrategy {
+    public class BronzeStrategy : IOrderStrategy{
 
-        public double CalculatePrice(double basePrice) => basePrice + 100;
+        public decimal CalculatePrice(decimal basePrice) => basePrice + 100;
 
         public string GetDeliveryType() => "Standard";
 

@@ -1,9 +1,33 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36511.14 d17.14
+VisualStudioVersion = 17.14.36511.14
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OPMBL", "OPMBL\OPMBL.csproj", "{B368E412-7753-460F-8B46-B7EB9288A11C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OPMDL", "OPMDL\OPMDL.csproj", "{92F4500B-3DE5-4B9B-A089-D5F9A4EBA06F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OPMUI", "OPMUI\OPMUI.csproj", "{125FE57B-2728-4F7E-92A6-633678A65BDA}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B368E412-7753-460F-8B46-B7EB9288A11C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B368E412-7753-460F-8B46-B7EB9288A11C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B368E412-7753-460F-8B46-B7EB9288A11C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B368E412-7753-460F-8B46-B7EB9288A11C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92F4500B-3DE5-4B9B-A089-D5F9A4EBA06F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92F4500B-3DE5-4B9B-A089-D5F9A4EBA06F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92F4500B-3DE5-4B9B-A089-D5F9A4EBA06F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92F4500B-3DE5-4B9B-A089-D5F9A4EBA06F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{125FE57B-2728-4F7E-92A6-633678A65BDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{125FE57B-2728-4F7E-92A6-633678A65BDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{125FE57B-2728-4F7E-92A6-633678A65BDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{125FE57B-2728-4F7E-92A6-633678A65BDA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection

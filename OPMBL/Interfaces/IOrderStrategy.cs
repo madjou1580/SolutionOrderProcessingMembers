@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 namespace OPMBL.Interfaces {
     public interface IOrderStrategy {
 
-        double CalculatePrice(double basePrice);
+        decimal CalculatePrice(decimal basePrice);
         string GetDeliveryType();
         bool HasWelcomePackage();
         bool HasNameTag();

@@ -5,6 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace OPMBL.Interfaces {
+
     public class GoldStrategy : IOrderStrategy {
 
         public decimal CalculatePrice(decimal basePrice) => basePrice * 3;
@@ -18,6 +19,7 @@ namespace OPMBL.Interfaces {
         public List<string> GetServices() {
             return new List<string> { "Dinner", "Pickup Service" };
         }
+
 
     }
 }

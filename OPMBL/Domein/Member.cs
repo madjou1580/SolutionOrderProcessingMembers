@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace OPMBL {
+namespace OPMBL.Domein {
     public class Member {
 
         public enum MemberStatus {
